@@ -1,0 +1,269 @@
+/* TRIVEXA CONTACT PAGE */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #F8F0E9;
+    color: #352217;
+    line-height: 1.6;
+}
+
+.site-header {
+    width: 100%;
+    min-height: 82px;
+    background-color: #FADBC4;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    padding: 12px 6%;
+    border-bottom: 1px solid #E8D9CC;
+}
+
+.brand img {
+    display: block;
+    width: 300px;
+    height: auto;
+}
+
+.navbar {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+.navbar a,
+.footer-links a {
+    text-decoration: none;
+    color: #4A3527;
+    font-size: 15px;
+}
+
+.navbar a:hover,
+.navbar a.active,
+.footer-links a:hover {
+    color: #98663B;
+}
+
+.navbar a.active {
+    border-bottom: 2px solid #79502F;
+    padding-bottom: 6px;
+}
+
+.quote-button {
+    text-decoration: none;
+    background-color: #68472F;
+    color: white;
+    padding: 12px 24px;
+    border-radius: 5px;
+}
+
+.quote-button:hover {
+    background-color: #422D1F;
+}
+
+.contact-section {
+    min-height: 430px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 45px;
+    padding: 55px 8%;
+    background-color: #F5E7DA;
+}
+
+.contact-info {
+    width: 45%;
+}
+
+.contact-info h1 {
+    font-family: Georgia, serif;
+    font-size: 36px;
+    margin-bottom: 8px;
+    color: #39251A;
+}
+
+.intro {
+    font-size: 15px;
+    margin-bottom: 25px;
+    color: #392C24;
+}
+
+.info-item {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    margin-bottom: 15px;
+}
+
+.info-item p {
+    font-size: 14px;
+    color: #302016;
+}
+
+.info-icon {
+    width: 36px;
+    height: 36px;
+    background-color: #714728;
+    color: white;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 17px;
+    flex-shrink: 0;
+}
+
+.contact-form {
+    width: 50%;
+    border-left: 2px solid #B89A7B;
+    padding-left: 42px;
+}
+
+.contact-form h2 {
+    font-family: Georgia, serif;
+    font-size: 24px;
+    color: #39251A;
+    margin-bottom: 14px;
+}
+
+.contact-form form {
+    display: flex;
+    flex-direction: column;
+    gap: 9px;
+}
+
+.contact-form input,
+.contact-form select,
+.contact-form textarea {
+    width: 100%;
+    padding: 10px 13px;
+    border: 1px solid #DFCFC0;
+    border-radius: 8px;
+    background-color: #FFFAF6;
+    font-family: Arial, sans-serif;
+    font-size: 13px;
+    color: #302016;
+}
+
+.contact-form input:focus,
+.contact-form select:focus,
+.contact-form textarea:focus {
+    outline: 2px solid #B89A7B;
+}
+
+.contact-form textarea {
+    resize: vertical;
+    min-height: 80px;
+}
+
+.contact-form button {
+    width: 100%;
+    padding: 11px;
+    border: none;
+    border-radius: 25px;
+    background-color: #704322;
+    color: white;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+.contact-form button:hover {
+    background-color: #4B2B19;
+}
+
+.form-note {
+    color: #705C4C;
+    font-size: 11px;
+    margin-top: 8px;
+}
+
+.site-footer {
+    min-height: 100px;
+    background-color: #422719;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    padding: 25px 6%;
+}
+
+.footer-brand img {
+    width: 150px;
+    height: auto;
+    background-color: #FFF9F4;
+    border-radius: 3px;
+}
+
+.footer-brand p,
+.copyright {
+    color: #E8D8C9;
+    font-size: 12px;
+    margin-top: 7px;
+}
+
+.footer-links {
+    display: flex;
+    gap: 18px;
+}
+
+.footer-links a {
+    color: #FFF9F4;
+    font-size: 13px;
+}
+
+@media (max-width: 760px) {
+    .site-header {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .navbar {
+        order: 3;
+        width: 100%;
+        justify-content: center;
+        gap: 22px;
+    }
+
+    .contact-section {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 30px;
+        padding: 40px 7%;
+    }
+
+    .contact-info,
+    .contact-form {
+        width: 100%;
+    }
+
+    .contact-form {
+        border-left: none;
+        border-top: 2px solid #B89A7B;
+        padding-left: 0;
+        padding-top: 25px;
+    }
+
+    .site-footer {
+        flex-direction: column;
+        text-align: center;
+    }
+}
+
+@media (max-width: 460px) {
+    .brand img {
+        width: 155px;
+    }
+
+    .contact-info h1 {
+        font-size: 30px;
+    }
+
+    .contact-form h2 {
+        font-size: 21px;
+    }

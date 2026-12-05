@@ -1,0 +1,191 @@
+TRIVEXA SERVICES PAGE
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #F8F0E9;
+    color: #352217;
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+}
+
+.site-header {
+    min-height: 82px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    padding: 12px 6%;
+    background-color: #FADBC4;
+    border-bottom: 1px solid #E8D9CC;
+}
+
+.brand img {
+    width: 300px;
+    height: auto;
+    display: block;
+}
+
+.navbar {
+    display: flex;
+    gap: 30px;
+}
+
+.navbar a,
+.footer-links a {
+    color: #4A3527;
+    text-decoration: none;
+    font-size: 15px;
+}
+
+.navbar a:hover,
+.navbar a.active,
+.footer-links a:hover {
+    color: #98663B;
+}
+
+.navbar a.active {
+    border-bottom: 2px solid #79502F;
+    padding-bottom: 6px;
+}
+
+.quote-button {
+    text-decoration: none;
+    background-color: #68472F;
+    color: white;
+    padding: 12px 24px;
+    border-radius: 5px;
+}
+
+.quote-button:hover {
+    background-color: #422D1F;
+}
+
+.page-banner {
+    min-height: 230px;
+    padding: 65px 20px;
+    text-align: center;
+    background-image: url("services_banner.jpg");
+    background-size: cover;
+    background-position: center;
+    font-family: Georgia, serif;
+}
+
+.page-banner h1 {
+    color: #190C04;
+    font-size: 42px;
+    margin-bottom: 12px;
+}
+
+.page-banner p {
+    color: #2D1F08;
+    font-size: 18px;
+}
+
+.service-list {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    padding: 50px 7%;
+}
+
+.service-card {
+    background-color: #F4E8DE;
+    padding: 35px 22px;
+    text-align: center;
+    border-radius: 10px;
+}
+
+.service-icon {
+    display: block;
+    font-size: 38px;
+    color: #805B3D;
+    margin-bottom: 15px;
+}
+
+.service-card h2 {
+    font-size: 20px;
+    color: #422D1F;
+    margin-bottom: 12px;
+}
+
+.service-card p {
+    font-size: 14px;
+    color: #705C4C;
+    line-height: 1.6;
+}
+
+.site-footer {
+    background-color: #422719;
+    color: white;
+    padding: 25px 6%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.footer-brand img {
+    width: 150px;
+    height: auto;
+    background-color: #FFF9F4;
+    border-radius: 3px;
+}
+
+.footer-brand p,
+.copyright {
+    color: #E8D8C9;
+    font-size: 12px;
+    margin-top: 7px;
+}
+
+.footer-links {
+    display: flex;
+    gap: 18px;
+}
+
+.footer-links a {
+    color: #FFF9F4;
+    font-size: 13px;
+}
+
+@media (max-width: 760px) {
+    .site-header {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .navbar {
+        order: 3;
+        width: 100%;
+        justify-content: center;
+        gap: 22px;
+    }
+
+    .service-list {
+        grid-template-columns: repeat(2, 1fr);
+        padding: 35px 5%;
+    }
+
+    .site-footer {
+        flex-direction: column;
+        text-align: center;
+    }
+}
+
+@media (max-width: 500px) {
+    .brand img {
+        width: 155px;
+    }
+
+    .service-list {
+        grid-template-columns: 1fr;
+    }
+
+    .page-banner h1 {
+        font-size: 34px;
+    }
+}
